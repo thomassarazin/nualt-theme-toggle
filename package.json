@@ -31,7 +31,7 @@
     "./package.json": "./package.json"
   },
   "bin": {
-    "nualt-theme-toggle": "./dist/cli.js"
+    "nualt-theme-toggle": "dist/cli.js"
   },
   "scripts": {
     "build": "tsc -p tsconfig.build.json && node scripts/copy-assets.mjs",
