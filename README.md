@@ -33,7 +33,7 @@ Then run your dev server, press `t` to switch theme, and press `Shift+H` to hide
 Before publishing to npm:
 
 ```bash
-cd /Users/thomassarazin/Lab/nualt-theme-toggle
+cd /Users/
 pnpm install
 pnpm build
 pnpm pack
@@ -42,7 +42,7 @@ pnpm pack
 In a fresh Next.js project:
 
 ```bash
-pnpm add /Users/thomassarazin/Lab/nualt-theme-toggle/nualt-theme-toggle-0.1.0.tgz
+pnpm add /Users/...
 pnpm exec nualt-theme-toggle init --no-install
 pnpm dev
 ```
