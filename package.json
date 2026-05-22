@@ -18,6 +18,7 @@
     "./dist/styles.css"
   ],
   "files": [
+    "assets",
     "dist",
     "README.md",
     "LICENSE"
