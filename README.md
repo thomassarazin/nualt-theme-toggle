@@ -28,22 +28,7 @@ The initializer:
 
 Then run your dev server, press `t` to switch theme, and press `Shift+H` to hide or show the floating button.
 
-## Local Tarball Test
-
-Before publishing to npm:
-
 ```bash
-cd /Users/
-pnpm install
-pnpm build
-pnpm pack
-```
-
-In a fresh Next.js project:
-
-```bash
-pnpm add /Users/...
-pnpm exec nualt-theme-toggle init --no-install
 pnpm dev
 ```
 
